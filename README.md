@@ -54,7 +54,7 @@ Développeur full stack spécialisé dans la création d’**applications web**,
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Thebigone221&theme=github_dark" alt="Profil GitHub" width="90%" />
   <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Thebigone221&bg_color=0d1117&color=6366f1&line=6366f1&point=ffffff&area=true&hide_border=true" alt="Activité GitHub" width="90%" />
+  <img src="https://ghchart.rshah.org/Thebigone221" alt="Activité GitHub" width="90%" />
 </p>
 
 ## 🎓 Parcours et certifications
