@@ -62,7 +62,7 @@ Développeur full stack spécialisé dans la création d’**applications web**,
 | Formation | Établissement | Période |
 |:--|:--|:--:|
 | Licence IAGE | ISI Dakar | 2023 – 2026 |
-| Baccalauréat série S | — | 2023 |
+| Baccalauréat série S | CPMS Cours Privée Mboutousow | 2023 |
 
 **Formations suivies :** Harvard CS50x · Harvard CS50P
 
