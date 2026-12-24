@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Mouhamadou Gueye, développeur full stack" width="100%" />
+  <img src="./assets/banner.gif" alt="Mouhamadou Gueye, développeur full stack" width="100%" />
 </p>
 
 <p align="center">
@@ -62,8 +62,8 @@ Développeur full stack spécialisé dans la création d’**applications web**,
 | Formation | Établissement | Période |
 |:--|:--|:--:|
 | Licence IAGE | ISI Dakar | 2023 – 2026 |
-| Baccalauréat série S | CPMS Cours Privée Mboutousow | 2023 |
+| Baccalauréat série S | Cours Privés Mboutou Sow | 2023 |
 
-**Formations suivies :** Harvard CS50x · Harvard CS50P
+**Certifications :** Harvard CS50x · Harvard CS50P
 
 **Langues :** Wolof (natif) · Français (courant) · Anglais (technique)
