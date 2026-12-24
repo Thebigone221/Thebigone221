@@ -2,7 +2,15 @@
 
 Développeur full stack spécialisé dans la création d’applications web, d’API et d’outils de gestion.
 
-## Technologies
+## À propos
+
+|  |  |
+|:--|:--|
+| **Formation** | Licence IAGE — ISI Dakar |
+| **Focus** | Applications web, API et outils de gestion |
+| **Projets** | RH Sonatel, MicroBank Manager, portfolio |
+
+## Stack technique
 
 - **Backend** : PHP, Laravel, Java, Jakarta EE
 - **Frontend** : Vue.js, TypeScript, React, JavaScript
@@ -12,23 +20,51 @@ Développeur full stack spécialisé dans la création d’applications web, d�
 
 ## Projets publics
 
-### [RH Sonatel](https://github.com/Thebigone221/rh-app)
+### RH Sonatel
 
 Application de gestion des ressources humaines développée avec Laravel, Vue 3, TypeScript et FastAPI. Elle couvre les employés, les congés, le recrutement, la paie et l’analyse RH.
 
-### [MicroBank Manager](https://github.com/Thebigone221/MicroBank-Manager)
+[Consulter le repository](https://github.com/Thebigone221/rh-app)
+
+### MicroBank Manager
 
 Application Java de gestion pour une institution de microfinance, avec Jakarta EE, JPA/Hibernate et MySQL.
 
-### [Mon portfolio](https://github.com/Thebigone221/mon-portfolio)
+[Consulter le repository](https://github.com/Thebigone221/MicroBank-Manager)
+
+### Mon portfolio
 
 Portfolio personnel présenté avec JavaScript. [Voir la démo](https://mon-portfolio-pi-five.vercel.app).
 
-## Objectifs
+## Statistiques
 
-Concevoir des applications robustes, utiles et faciles à maintenir, tout en développant mes compétences en architecture logicielle et en intelligence artificielle.
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Thebigone221&theme=github_dark" alt="Profil GitHub" width="85%" />
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Thebigone221&bg_color=0d1117&color=6366f1&line=6366f1&point=ffffff&area=true" alt="Activité GitHub" width="90%" />
+</p>
 
-## Liens
+## Parcours & certifications
+
+| Formation | Établissement | Période |
+|:--|:--|:--:|
+| Licence IAGE | ISI Dakar | 2023 – 2026 |
+| Baccalauréat série S | — | 2023 |
+
+**Certifications / formations suivies**
+
+- Harvard CS50x
+- Harvard CS50P
+
+**Langues**
+
+| Langue | Niveau |
+|:--|:--|
+| Français | Niveau très élevé |
+| Anglais | Technique |
+| Wolof | Natif |
+
+## Contact
 
 - [GitHub](https://github.com/Thebigone221)
 - [Portfolio](https://mon-portfolio-pi-five.vercel.app)
