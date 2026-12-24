@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.gif" alt="Mouhamadou Gueye, développeur full stack" width="100%" />
+  <img src="./assets/banner.png" alt="Mouhamadou Gueye, développeur full stack" width="100%" />
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
   <a href="https://github.com/Thebigone221"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-## 👋 À propos
+## À propos
 
 Développeur full stack spécialisé dans la création d’**applications web**, d’**API** et d’**outils de gestion**.
 
